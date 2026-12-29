@@ -1,12 +1,856 @@
-<!doctype html>
-  <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Smart Tools Privacy Policy - Draft</title>
-  <style>
-  body{font:16px/1.6 system-ui;background:#eef3f5;color:#183047;margin:0}
-header{background:#125e72;color:white;padding:2rem;text-align:center}
-main{max-width:48rem;margin:2rem auto;background:white;padding:2rem}
-h2{color:#125e72}.notice{background:#fff1cb;padding:1rem}
-</style></head><body>
-  <header><h1>Smart Tools</h1><p>Privacy Policy</p></header><main>
-  <p class="notice"><strong>Draft for developer review.</strong> Not ready for Google Play submission.</p>
-<h2>Scope</h2><p>This draft covers Smart Tools 1.0.0 for Android (in.smarttools.scanpdf). It is based on the release documentation and must be reviewed against the actual release and current SDK disclosures before submission.</p><h2>Documents, photos and camera</h2><p>When you scan, the app uses the camera. You may also choose photos, PDFs or other files from your device. These can contain personal information. Selected inputs and working copies are processed locally for scanning, OCR, editing and conversion. Passport photo background processing and AI Count image processing also run locally.</p><h2>Local storage and history</h2><p>The app keeps a local history of saved output names, content references, sizes and timestamps. Accepted Scan to PDF pages are stored as private local drafts even after export. Some working files are kept in private cache. The app also stores settings such as language and theme.</p><h2>Google and other services</h2><p>The document scanner uses Google ML Kit and Google Play services. Google components may download scanner resources and transmit SDK diagnostics. Review Google disclosures for current details. The app does not automatically upload documents to Google Drive. A file provider or other app you choose may sync or process your files under its own terms.</p><h2>Accounts and advertising</h2><p>The release documentation says no account or advertising is included and no paid subscriptions are enabled. Other analytics and data practices require developer review.</p><h2>Retention and deletion</h2><p>Clear the local history list in Settings. On Home, long press a Scan to PDF draft to delete it. Private working files are normally deleted when the activity is destroyed; older abandoned sessions are removed on a later startup. Clearing app storage removes drafts, settings, history and private cached files. Exported copies remain in the location you selected and must be deleted there separately. A fixed retention period is not specified.</p><h2>Contact and review</h2><p>Responsible developer: Sanjay Kumar Yadav. Privacy contact: <a href="mailto:sanjay.yadaw94@gmail.com">sanjay.yadaw94@gmail.com</a>. Before publishing, verify the release, all permissions, SDK data practices, sharing and retention.</p>                         </main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Official Privacy Policy for Smart Tools Android application.">
+
+    <meta name="theme-color" content="#103d91">
+
+    <title>Smart Tools - Privacy Policy</title>
+
+    <style>
+        :root {
+            --primary: #103d91;
+            --secondary: #2563eb;
+            --background: #f1f5f9;
+            --surface: #ffffff;
+            --text: #263449;
+            --muted: #64748b;
+            --border: #dbe5ef;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        header {
+            background: linear-gradient(
+                135deg, #103d91, #2563eb
+            );
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 0 0 10px;
+        }
+
+        header h2 {
+            font-size: 23px;
+            font-weight: normal;
+            margin: 0 0 15px;
+        }
+
+        header p {
+            margin: 5px 0;
+            color: #e0edff;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 30px auto;
+            padding: 0 16px;
+        }
+
+        section {
+            background: var(--surface);
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 23px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--primary);
+            font-size: 18px;
+        }
+
+        header h2 {
+            color: white;
+        }
+
+        a {
+            color: var(--secondary);
+            overflow-wrap: anywhere;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .notice {
+            background: #eff6ff;
+            border-left: 4px solid var(--secondary);
+            padding: 16px;
+            border-radius: 6px;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            border: 1px solid var(--border);
+            text-align: left;
+            padding: 12px;
+            vertical-align: top;
+        }
+
+        th {
+            color: white;
+            background: var(--primary);
+        }
+
+        tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        footer {
+            background: #10254b;
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 16px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 29px;
+            }
+
+            header {
+                padding: 35px 15px;
+            }
+
+            section {
+                padding: 18px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            body {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Tools</h1>
+    <h2>Privacy Policy</h2>
+
+    <p>Effective Date: 29 December 2026</p>
+    <p>Last Updated: 29 December 2026</p>
+    <p>Application Version: 1.0.0</p>
+    <p>Package Name: smarttools.myapp</p>
+</header>
+
+<main class="container">
+
+    <section>
+        <h2>1. Introduction</h2>
+
+        <p>
+            Smart Tools is an Android productivity application
+            developed by Sanjay Kumar Yadav.
+        </p>
+
+        <p>
+            The application provides document scanning,
+            PDF editing, file conversion, optical character
+            recognition (OCR), passport photo creation,
+            background removal, image editing, signature
+            insertion and AI-assisted object counting.
+        </p>
+
+        <p>
+            This Privacy Policy explains how Smart Tools
+            accesses, processes, collects, uses, stores,
+            protects and transfers information when you
+            use the application.
+        </p>
+
+        <div class="notice">
+            Document and image processing is designed to
+            take place on your device. Certain technical
+            information may be transmitted by Google ML Kit
+            and Google Play services as described below.
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Information Accessed by the Application</h2>
+
+        <h3>2.1 Camera</h3>
+
+        <p>
+            Smart Tools may use the device camera or the
+            camera interface provided by Google Play services
+            to capture documents and photographs when
+            requested by the user.
+        </p>
+
+        <h3>2.2 Photos and Images</h3>
+
+        <p>
+            Users may select photographs and images for
+            editing, passport photo creation, background
+            removal, document scanning, OCR and object
+            counting.
+        </p>
+
+        <h3>2.3 Files and Documents</h3>
+
+        <p>
+            The application accesses PDF documents and
+            other supported files selected by the user
+            for viewing, editing, scanning, conversion
+            and saving.
+        </p>
+
+        <h3>2.4 Signatures and Personal Content</h3>
+
+        <p>
+            Users may insert handwritten signatures,
+            signature images and other visual elements
+            into documents.
+        </p>
+
+        <p>
+            Selected documents and images may contain
+            personal or sensitive information. Smart Tools
+            processes this content to provide the requested
+            editing and document functions.
+        </p>
+
+        <h3>2.5 Local Application Information</h3>
+
+        <p>The application may store locally:</p>
+
+        <ul>
+            <li>Saved file names and references.</li>
+            <li>File sizes and timestamps.</li>
+            <li>Document processing history.</li>
+            <li>Saved Scan to PDF drafts.</li>
+            <li>Temporary editing and working files.</li>
+            <li>Language, theme and application settings.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. AI and Local Image Processing</h2>
+
+        <p>
+            Smart Tools provides image-processing features
+            that include:
+        </p>
+
+        <ul>
+            <li>Passport photo background removal.</li>
+            <li>Background color customization.</li>
+            <li>Manual background refinement.</li>
+            <li>Image positioning and resizing.</li>
+            <li>Optical character recognition (OCR).</li>
+            <li>AI-assisted object counting (AI Count).</li>
+        </ul>
+
+        <p>
+            These features process selected images and
+            documents locally on the user's device.
+            Smart Tools does not automatically upload
+            this content to a developer-operated cloud
+            server for processing.
+        </p>
+    </section>
+
+    <section>
+        <h2>4. Google ML Kit and Google Play Services</h2>
+
+        <p>
+            Smart Tools integrates Google ML Kit and
+            Google Play services to support document
+            scanning and related functionality.
+        </p>
+
+        <p>
+            Google Play services may download scanner
+            components, machine learning models and
+            other resources required by these features.
+        </p>
+
+        <p>
+            According to Google's ML Kit documentation,
+            document scanning and ML Kit input processing
+            take place on the device. ML Kit does not send
+            the original image or text inputs and their
+            processing results to Google servers as part
+            of its documented on-device processing.
+        </p>
+
+        <p>
+            Google ML Kit may collect technical information,
+            including:
+        </p>
+
+        <ul>
+            <li>Device manufacturer and model.</li>
+            <li>Android operating system information.</li>
+            <li>Application package and version information.</li>
+            <li>Device or installation identifiers.</li>
+            <li>SDK usage and feature interaction events.</li>
+            <li>Processing time and performance measurements.</li>
+            <li>Image format, resolution and input/output sizes.</li>
+            <li>Model download and initialization events.</li>
+            <li>Diagnostic information and error codes.</li>
+        </ul>
+
+        <p>
+            Google uses this information for technical
+            diagnostics, usage measurement, compatibility,
+            maintenance, troubleshooting and improvement
+            of its services.
+        </p>
+
+        <p>
+            Google states that the technical information
+            described in its ML Kit disclosure is encrypted
+            during transmission using HTTPS.
+        </p>
+
+        <h3>Official Google Privacy Resources</h3>
+
+        <ul>
+            <li>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Google Privacy Policy
+                </a>
+            </li>
+
+            <li>
+                <a href="https://developers.google.com/ml-kit/terms"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Google ML Kit Terms and Privacy
+                </a>
+            </li>
+
+            <li>
+                <a href="https://developers.google.com/ml-kit/android-data-disclosure"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Google ML Kit Android Data Disclosure
+                </a>
+            </li>
+
+            <li>
+                <a href="https://developers.google.com/ml-kit/vision/doc-scanner"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Google ML Kit Document Scanner
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5. Data Collection and Usage</h2>
+
+        <p>
+            The following table summarizes the main
+            information handling practices of Smart Tools.
+        </p>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Handling</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Photos and images</td>
+                        <td>Local processing</td>
+                        <td>Scanning and image editing</td>
+                    </tr>
+
+                    <tr>
+                        <td>Files and documents</td>
+                        <td>Local processing</td>
+                        <td>PDF editing and conversion</td>
+                    </tr>
+
+                    <tr>
+                        <td>Signatures</td>
+                        <td>Local processing</td>
+                        <td>Document customization</td>
+                    </tr>
+
+                    <tr>
+                        <td>App interactions</td>
+                        <td>May be collected by Google SDKs</td>
+                        <td>Usage analytics</td>
+                    </tr>
+
+                    <tr>
+                        <td>Diagnostics</td>
+                        <td>May be collected by Google SDKs</td>
+                        <td>Troubleshooting and analytics</td>
+                    </tr>
+
+                    <tr>
+                        <td>Other app performance data</td>
+                        <td>May be collected by Google SDKs</td>
+                        <td>Performance measurement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Device or other IDs</td>
+                        <td>May be collected by Google SDKs</td>
+                        <td>Technical diagnostics and analytics</td>
+                    </tr>
+
+                    <tr>
+                        <td>Application history and settings</td>
+                        <td>Local storage</td>
+                        <td>Application functionality</td>
+                    </tr>
+
+                    <tr>
+                        <td>Support email information</td>
+                        <td>Provided voluntarily by email</td>
+                        <td>Customer support and privacy requests</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>6. Data Sharing and Third-Party Services</h2>
+
+        <p>
+            Smart Tools does not sell personal information.
+        </p>
+
+        <p>
+            Technical information may be transmitted to
+            Google through the integrated Google ML Kit
+            and Google Play services components for the
+            purposes described in this Privacy Policy.
+        </p>
+
+        <p>
+            Users may choose to export or share documents
+            and images using Android sharing functions,
+            email applications, messaging applications,
+            file providers or cloud storage services.
+        </p>
+
+        <p>
+            When a user selects an external application
+            or storage provider, the handling of that
+            information is subject to the privacy practices
+            of the selected service.
+        </p>
+
+        <p>
+            Smart Tools does not automatically upload
+            user documents to Google Drive.
+        </p>
+    </section>
+
+    <section>
+        <h2>7. Application Permissions</h2>
+
+        <p>
+            Depending on the feature and Android version,
+            Smart Tools may use the following capabilities:
+        </p>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Capability</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Camera or scanner interface</td>
+                        <td>
+                            Capture documents and photographs.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Selected photos and files</td>
+                        <td>
+                            Import and process user-selected
+                            content.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Local file storage</td>
+                        <td>
+                            Save documents, drafts, images
+                            and converted files.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Internet connectivity</td>
+                        <td>
+                            Google service communication,
+                            resource downloads and SDK
+                            diagnostics.
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            Users can manage applicable application
+            permissions through Android device settings.
+        </p>
+    </section>
+
+    <section>
+        <h2>8. Advertising, Payments and Accounts</h2>
+
+        <p>
+            Smart Tools version 1.0.0 does not require
+            users to create an account or register
+            with a username or password.
+        </p>
+
+        <p>
+            This release does not display advertisements
+            or offer paid subscriptions or in-app purchases.
+        </p>
+
+        <p>
+            Technical device or installation identifiers
+            used by integrated SDKs are described in
+            Section 4.
+        </p>
+
+        <p>
+            If future versions introduce advertising,
+            payments, accounts or additional data collection,
+            this Privacy Policy and the relevant Google Play
+            disclosures will be updated accordingly.
+        </p>
+    </section>
+
+    <section>
+        <h2>9. Data Security</h2>
+
+        <p>
+            Smart Tools uses local application storage
+            and Android's file access mechanisms to
+            handle user-selected content.
+        </p>
+
+        <p>
+            Private working files and application settings
+            are stored within application-controlled
+            storage where applicable.
+        </p>
+
+        <p>
+            Google ML Kit encrypts its documented
+            technical data transfers using HTTPS.
+        </p>
+
+        <p>
+            Exported files are stored in the location
+            selected by the user. Their protection may
+            depend on device security, storage settings
+            and the selected file provider.
+        </p>
+
+        <p>
+            No method of electronic storage or transmission
+            can guarantee absolute security. Users should
+            protect access to their devices and sensitive
+            documents.
+        </p>
+    </section>
+
+    <section>
+        <h2>10. Data Retention</h2>
+
+        <h3>10.1 Saved Documents and Images</h3>
+
+        <p>
+            Exported documents and images remain in
+            their selected storage locations until
+            deleted by the user or managed by the
+            relevant storage provider.
+        </p>
+
+        <h3>10.2 Local History and Drafts</h3>
+
+        <p>
+            Application history, saved drafts and settings
+            may remain in local application storage until
+            removed by the user or application storage
+            is cleared.
+        </p>
+
+        <p>
+            Accepted Scan to PDF drafts may remain
+            available after a PDF has been exported.
+        </p>
+
+        <h3>10.3 Temporary Files</h3>
+
+        <p>
+            Working files are generally removed when
+            the related editing session closes.
+            Abandoned temporary sessions may be cleaned
+            during a subsequent application startup.
+        </p>
+
+        <h3>10.4 Third-Party Technical Data</h3>
+
+        <p>
+            Technical information collected by Google
+            services is retained according to Google's
+            applicable retention practices.
+        </p>
+
+        <p>
+            Smart Tools does not control Google's
+            server-side retention periods.
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/technologies/retention"
+               target="_blank"
+               rel="noopener noreferrer">
+                Google Data Retention Policy
+            </a>
+        </p>
+
+        <h3>10.5 Support Communications</h3>
+
+        <p>
+            Information voluntarily provided by email
+            is retained only as necessary to respond to
+            requests, resolve issues and meet applicable
+            legal obligations.
+        </p>
+    </section>
+
+    <section>
+        <h2>11. Data Deletion and User Controls</h2>
+
+        <p>
+            Users may manage or remove locally stored
+            information using the following methods:
+        </p>
+
+        <ol>
+            <li>
+                Clear the application's local history
+                using the Settings section.
+            </li>
+
+            <li>
+                Delete saved Scan to PDF drafts from
+                the Home screen using the available
+                draft deletion controls.
+            </li>
+
+            <li>
+                Clear application cache through Android
+                Settings to remove applicable temporary
+                files.
+            </li>
+
+            <li>
+                Clear application storage through
+                Android Settings to remove application
+                settings, private drafts, history and
+                locally stored application data.
+            </li>
+
+            <li>
+                Delete exported documents and images
+                separately using the device file manager
+                or the selected storage provider.
+            </li>
+        </ol>
+
+        <div class="notice">
+            Clearing application storage is different
+            from deleting exported files. Exported
+            files may remain in their original
+            destination after the application is
+            uninstalled or its storage is cleared.
+        </div>
+
+        <p>
+            Because Smart Tools does not provide user
+            accounts, there is no Smart Tools account
+            deletion process.
+        </p>
+
+        <p>
+            Clearing local application data does not
+            automatically delete information previously
+            collected by Google services.
+        </p>
+
+        <p>
+            Users may contact the developer for assistance
+            with privacy-related requests.
+        </p>
+    </section>
+
+    <section>
+        <h2>12. User Privacy Rights</h2>
+
+        <p>
+            Depending on applicable laws, users may have
+            rights relating to access, correction, deletion
+            or restriction of personal information.
+        </p>
+
+        <p>
+            Users can contact the developer using the email
+            address provided below to submit a privacy
+            inquiry or request.
+        </p>
+
+        <p>
+            Requests relating to information independently
+            processed by Google or another external service
+            may need to be addressed directly to that
+            service provider.
+        </p>
+    </section>
+
+    <section>
+        <h2>13. Changes to This Privacy Policy</h2>
+
+        <p>
+            This Privacy Policy may be updated when
+            application functionality, integrated SDKs,
+            data handling practices or applicable legal
+            requirements change.
+        </p>
+
+        <p>
+            The updated policy will be published on this
+            page with a revised Last Updated date.
+        </p>
+    </section>
+
+    <section>
+        <h2>14. Contact Information</h2>
+
+        <p>
+            If you have questions about this Privacy
+            Policy, data handling or deletion requests,
+            please contact:
+        </p>
+
+        <p>
+            <strong>Developer:</strong>
+            Sanjay Kumar Yadav
+        </p>
+
+        <p>
+            <strong>Application:</strong>
+            Smart Tools
+        </p>
+
+        <p>
+            <strong>Package Name:</strong>
+            smarttools.myapp
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+
+            <a href="mailto:sanjay.yadaw94@gmail.com">
+                sanjay.yadaw94@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>Privacy Policy URL:</strong>
+
+            <a href="https://sanjayyadaw94-coder.github.io/App_Policy/smart-tools.html">
+                Smart Tools Privacy Policy
+            </a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        &copy; 2026 Smart Tools.
+        All rights reserved.
+    </p>
+
+    <p>Developed by Sanjay Kumar Yadav</p>
+</footer>
+
+</body>
+</html>
